@@ -1,0 +1,73 @@
+body, html{
+    margin:0;
+    padding:0;
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+
+.background{
+    width:100vw;
+    height: 100vh;
+    object-fit: cover;
+}
+
+#mascota{
+    position: absolute;
+    top: 46%;
+    left: 78%;
+    height: 19vh;
+    width: 8vw;
+    opacity: 0;
+transition: opacity 0.3s ease;
+}
+
+#mascota:hover{
+    opacity: 1;
+    cursor: pointer;
+}
+
+#beto{
+    position: absolute;
+    top: 57%;
+    left: 59%;
+    height: 12vh;
+    width: 9vw;
+     opacity: 0;
+transition: opacity 0.3s ease;
+}
+
+#beto:hover{
+    opacity: 1;
+    cursor: pointer;
+}
+
+#betty{
+    position: absolute;
+    top: 50%;
+    left: 38%;
+    height: 50vh;
+    width: 20vw;
+    opacity: 0;
+transition: opacity 0.3s ease;
+}
+
+#betty:hover{
+    opacity: 1;
+    cursor: pointer;
+}
+
+#lucile{
+    position: absolute;
+    top: 48%;
+    left: 24%;
+    height: 21vh;
+    width: 11vw;
+    opacity: 0;
+transition: opacity 0.3s ease;
+}
+
+#lucile:hover{
+    opacity: 1;
+    cursor: pointer;
+}
